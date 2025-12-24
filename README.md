@@ -52,8 +52,7 @@ Models were evaluated using:
 - ANN performance is comparable or better when properly tuned
 
 ## 📁 Project Files
-- `Dl Project Customer Churn.ipynb` – ANN model implementation
-- Random Forest model included for baseline comparison
+- ![image alt](https://github.com/rishu8587/Customer-Churn-prediction-Ann---Deep-Learning-/blob/e054af478f97d9cf38b69258c5e7a25e74840bcb/Dl%20Project%20Customer%20Churn.ipynb)
 
 ## ✅ Conclusion
 This project demonstrates practical application of **Deep Learning using ANN**
