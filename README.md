@@ -53,6 +53,7 @@ Models were evaluated using:
 
 ## 📁 Project Files
 - ![image alt](https://github.com/rishu8587/Customer-Churn-prediction-Ann---Deep-Learning-/blob/e054af478f97d9cf38b69258c5e7a25e74840bcb/Dl%20Project%20Customer%20Churn.ipynb)
+- ![image alt](https://github.com/rishu8587/Customer-Churn-prediction-Ann---Deep-Learning-/blob/606d4a914fdb7304d710b9ebca184a551c30be27/Dl%20Project%20Customer%20Churn%20Using%20Random%20forest.ipynb)
 
 ## ✅ Conclusion
 This project demonstrates practical application of **Deep Learning using ANN**
